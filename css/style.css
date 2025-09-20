@@ -640,6 +640,39 @@ body {
     align-items: stretch;
 }
 
+/* Icon styling for service cards */
+.text .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.text .icon i {
+    font-size: 1.8rem;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.text .one:hover .icon,
+.text .two:hover .icon,
+.text .three:hover .icon {
+    background: rgba(59, 130, 246, 0.2);
+    transform: scale(1.1);
+}
+
+.text .one:hover .icon i,
+.text .two:hover .icon i,
+.text .three:hover .icon i {
+    color: #60a5fa;
+    transform: scale(1.1);
+}
+
 .text .one, .text .two, .text .three {
     background: linear-gradient(135deg, 
         rgba(255, 255, 255, 0.12) 0%, 
