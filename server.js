@@ -30,7 +30,9 @@ app.use(limiter);
 
 // CORS configuration
 app.use(cors({
-  origin: ['http://localhost:8000', 'http://127.0.0.1:8000'],
+  origin: process.env.NODE_ENV === 'production' 
+    ? ['https://your-vercel-domain.vercel.app', 'https://swftagency.com', 'https://www.swftagency.com']
+    : ['http://localhost:8000', 'http://127.0.0.1:8000', 'http://localhost:3000'],
   credentials: true
 }));
 
