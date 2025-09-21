@@ -4,9 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="auto, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/more-animations.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <script src="js/script.js"></script>
     <script src="js/animations.js"></script>
     <title>Swift agency</title>
@@ -25,7 +23,25 @@
     <div class="menu" id="menu">
           <li><a href="">Home</a></li>
          <li><a href="about.html">About US</a></li>
-         <li><a href="services.html">Services</a></li>
+         <div class="dropdown">
+          <li><a href="services.html">Services</a></li>
+          <li><a href=""><i class="arrow down"></i></li>
+            <div class="dropdowncontent">
+                <a href="">Web Design</a>
+                <a href="">Web Development</a>
+                <a href="">Digital Marketing</a>
+                <a href="">Graphic Design</a>
+                <a href="">SEO</a>
+                <a href="">Content Writing</a>
+                <a href="">App Development</a>
+                
+                <a href="">UX/UI Design</a>
+                <a href="">Email Marketing</a>
+                <a href="">PPC Advertising</a>
+                <a href="">Market Research</a>
+                <a href="">Event Management</a>
+            </div>
+            </div>
 
           <li><a href="portfolio.html">Portfolio</a></li>
            <li><a href="enquiry.html">Enquiry</a></li>
@@ -67,37 +83,38 @@
     <div class="lef">
         <div class="rit">
             <h1>
-            Transform Your Online Presence with Our Expert Design and Marketing Solutions
+            Transform Your Online Presence with Our Expert Design and Marketing Solutions.
             </h1>
             <h2>
             Our custom website designs are tailored to reflect your brand's unique identity. We focus on creating user-friendly experiences that engage visitors and drive conversions. Let us help you stand out in the digital landscape.
             </h2>
         </div>
+
         
-        <div class="text">
-            <div class="one">
-                <div class="icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
+        
+        <div class="search-container">
+            <svg class="search-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="11" cy="11" r="8" stroke="#fff" stroke-width="2"/>
+                <path d="m21 21-4.35-4.35" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <input type="text" placeholder="email...">
+            <div class="text">
+                <div class="one">
                 <h2>Elevate Your Visibility with Our Proven SEO Optimization Techniques</h2>
                 <p>Boost your search engine rankings and attract more organic traffic.</p>
                 <a href=""><span>Learn more <i class="fa-solid fa-arrow-right"></i></span></a>
-            </div>
-            <div class="two">
-                <div class="icon">
-                    <i class="fa-solid fa-users"></i>
                 </div>
-                <h2>Engage Your Audience with Effective Social Media Marketing Strategies</h2>
-                <p>Connect with your audience and build brand loyalty through social platforms.</p>
-                <a href=""><span>sign up <i class="fa-solid fa-arrow-right"></i></span></a>
-            </div>
-            <div class="three">
-                <div class="icon">
-                    <i class="fa-solid fa-download"></i>
+                <div class="two">
+                    <h2>Engage Your Audience with Effective Social Media Marketing Strategies</h2>
+                    <p>Connect with your audience and build brand loyalty through social platforms.</p>
+                    <a href=""><span>sign up<i class="fa-solid fa-arrow-right"></i></span></a>
+
                 </div>
-                <h2>Comprehensive Solutions to Drive Your Business Growth Online</h2>
-                <p>Partner with us for a holistic approach to your digital marketing needs.</p>
-                <a href=""><span>Get started <i class="fa-solid fa-arrow-right"></i></span></a>
+                <div class="three">
+                    <h2>Comprehensive Solutions to Drive Your Business Growth Online</h2>
+                    <p>Partner with us for a holistic approach to your digital marketing needs.</p>
+                    <a href=""><span>Get started<i class="fa-solid fa-arrow-right"></i></span></a>
+                </div>
             </div>
         </div>
     </div>
@@ -455,19 +472,19 @@
     <p class="animate-on-scroll fade-in-up animate-delay-1">Latest industry news, tips, and insights from our experts.</p>
     <div class="blog-cards">
         <div class="blog-card animate-on-scroll scale-in animate-delay-1">
-            <img src="images/blog1.svg" alt="Blog 1">
+            <img src="images/blog1.jpg" alt="Blog 1">
             <h2>5 Tips for Creating a User-Friendly Website</h2>
             <p>Learn how to design a website that is easy to navigate and provides a great user experience.</p>
             <a href=""><span>Read more <i class="fa-solid fa-arrow-right"></i></span></a>
         </div>
         <div class="blog-card animate-on-scroll scale-in animate-delay-2">
-            <img src="images/blog2.svg" alt="Blog 2">
+            <img src="images/blog2.jpg" alt="Blog 2">
             <h2>The Importance of SEO for Your Business</h2>
             <p>Discover why SEO is crucial for driving traffic to your website and increasing your online visibility.</p>
             <a href=""><span>Read more <i class="fa-solid fa-arrow-right"></i></span></a>
         </div>
         <div class="blog-card animate-on-scroll scale-in animate-delay-3">
-            <img src="images/blog3.svg" alt="Blog 3">
+            <img src="images/blog3.jpg" alt="Blog 3">
             <h2>How to Leverage Social Media for Marketing</h2>
             <p>Explore strategies for using social media platforms to promote your business and engage with your audience.</p>
             <a href=""><span>Read more <i class="fa-solid fa-arrow-right"></i></span></a>
@@ -589,23 +606,23 @@
         <div class="footer-section">
             <h3>CONTACT US</h3>
             <div class="contact-info">
-                <div class="contact-item"><a href="tel:+2349162810211">
+                <div class="contact-item"><a href="">
                     <i class="fas fa-phone"></i>
                     <span class="contact-label">Phone:</span>
                     </a>
-                    <span class="contact-value">+234-916-281-0211</span>
+                    <span class="contact-value">+44 (0) 745 0338 203</span>
                 </div>
-                <div class="contact-item"><a href="mailto:swftagency@gmail.com">
+                <div class="contact-item"><a href="">
                     <i class="fas fa-envelope"></i>
                     <span class="contact-label">Email:</span>
                     </a>
-                    <span class="contact-value">swfagency@gmail.com</span>
+                    <span class="contact-value">contact@fronttobackdevelopment.com</span>
                 </div>
-                <div class="contact-item"><a href="https://wa.link/n4oou3">
+                <div class="contact-item"><a href="">
                     <i class="fab fa-whatsapp"></i>
                     <span class="contact-label">WhatsApp:</span>
                     </a>
-                    <span class="contact-value">wa.me/@swftagency/span>
+                    <span class="contact-value">wa.me/@FrontToBackDevelopment</span>
                 </div>
                 <div class="contact-item"><a href="https://www.instagram.com/swftagency/">
                     <i class="fab fa-instagram"></i>
@@ -613,7 +630,7 @@
                     </a>
                     <span class="contact-value">@swftagency</span>
                 </div>
-                <div class="contact-item"><a href="https://www.tiktok.com/swftagency/" target="_blank">
+                <div class="contact-item"><a href="" target="_blank">
                     <i class="fab fa-tiktok"></i>
                     <span class="contact-label">Tiktok:</span>
                     </a>
