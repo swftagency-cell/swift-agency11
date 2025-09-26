@@ -80,3 +80,10 @@ build/
 
 # XAMPP specific (if any)
 *.bak
+
+# WhatsApp Web.js cache and auth files
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+
+# Sensitive configuration files
+backend/config/config.php

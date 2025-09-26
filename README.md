@@ -1,160 +1,151 @@
-# Swift Agency - Node.js Backend
+# Swift Agency Website
 
-This project has been successfully converted from PHP to Node.js, providing a modern, scalable backend solution.
+A modern digital marketing agency website with separated backend and frontend architecture.
 
-## 🚀 Features
+## Project Structure
 
-- **Node.js & Express**: Fast and lightweight web framework
-- **SQLite Database**: File-based database for easy deployment
-- **Email Integration**: Automated email notifications using Nodemailer
-- **Security**: Helmet for security headers, rate limiting, CORS support
-- **API Endpoints**: RESTful APIs for appointments, enquiries, and newsletter
-- **Modern Architecture**: Clean separation of concerns with routes and database modules
+```
+swift-agency/
+├── backend/                 # Server-side code
+│   ├── admin/              # Admin panel PHP files
+│   ├── api/                # API endpoints
+│   ├── config/             # Configuration files
+│   ├── database/           # Database setup and models
+│   ├── includes/           # PHP includes (email functionality)
+│   ├── routes/             # Express.js routes
+│   ├── server.js           # Main server file
+│   ├── package.json        # Backend dependencies
+│   └── vercel.json         # Backend deployment config
+├── frontend/               # Client-side code
+│   ├── css/                # Stylesheets
+│   ├── js/                 # JavaScript files
+│   ├── images/             # Static images
+│   ├── *.html              # HTML pages
+│   └── ...
+├── .env.example            # Environment variables template
+├── .gitignore              # Git ignore rules
+├── package.json            # Root package.json
+├── vercel.json             # Main deployment config
+└── README.md               # This file
+```
 
-## 📋 Prerequisites
+## Features
 
-Before running this application, make sure you have:
+- **Appointment Booking System**: Schedule consultations and meetings
+- **AI Chatbot**: Interactive customer support
+- **Contact Forms**: Multiple contact and enquiry forms
+- **Newsletter Signup**: Email subscription management
+- **Admin Panel**: Backend management interface
+- **Responsive Design**: Mobile-friendly interface
 
-- **Node.js** (version 14.0.0 or higher)
-- **npm** (Node Package Manager)
+## Technology Stack
 
-### Installing Node.js
+### Backend
+- **Node.js** with Express.js
+- **SQLite** database
+- **PHP** for admin functionality
+- **Nodemailer** for email services
+- **OpenAI API** for chatbot functionality
 
-1. **Download Node.js** from [https://nodejs.org/](https://nodejs.org/)
-2. **Install** the LTS version for your operating system
-3. **Verify installation** by opening a terminal/command prompt and running:
+### Frontend
+- **HTML5** semantic markup
+- **CSS3** with modern animations
+- **Vanilla JavaScript** for interactivity
+- **Responsive design** principles
+
+## Setup Instructions
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm (v8 or higher)
+- PHP (for admin panel)
+
+### Installation
+
+1. **Clone the repository**
    ```bash
-   node --version
-   npm --version
+   git clone https://github.com/swftagency-cell/swift-agency.git
+   cd swift-agency
    ```
 
-## 🛠️ Installation & Setup
-
-1. **Navigate to the project directory**:
+2. **Install backend dependencies**
    ```bash
-   cd "c:\xampp\htdocs\swift agency"
-   ```
-
-2. **Install dependencies**:
-   ```bash
+   cd backend
    npm install
    ```
 
-3. **Start the server**:
+3. **Environment setup**
    ```bash
+   cp .env.example .env
+   # Edit .env with your configuration
+   ```
+
+4. **Start the development server**
+   ```bash
+   # From the backend directory
+   npm run dev
+   
+   # Or from the root directory
    npm start
    ```
-   
-   Or alternatively:
-   ```bash
-   node server.js
-   ```
 
-4. **Access the application**:
-   - Website: http://localhost:3000
-   - API Documentation: http://localhost:3000/api
-   - Health Check: http://localhost:3000/api/health
+### Environment Variables
 
-## 📡 API Endpoints
+Create a `.env` file in the root directory with:
 
-### Appointments
-- `GET /api/appointments` - Get all appointments
-- `POST /api/appointments` - Create new appointment
-- `PUT /api/appointments/:id` - Update appointment
-- `DELETE /api/appointments/:id` - Delete appointment
-
-### Enquiries
-- `GET /api/enquiry` - Get all enquiries
-- `POST /api/enquiry` - Submit new enquiry
-- `PUT /api/enquiry/:id` - Update enquiry
-- `DELETE /api/enquiry/:id` - Delete enquiry
-
-### Newsletter
-- `POST /api/newsletter/subscribe` - Subscribe to newsletter
-- `POST /api/newsletter/unsubscribe` - Unsubscribe from newsletter
-- `GET /api/newsletter/subscribers` - Get all subscribers
-- `GET /api/newsletter/stats` - Get subscription statistics
-- `DELETE /api/newsletter/:id` - Delete subscriber
-
-### Chatbot
-- `POST /api/chatbot` - Send message to chatbot
-
-## 🗄️ Database
-
-The application uses SQLite databases stored in the `database/` directory:
-- `appointments.db` - Appointment bookings
-- `enquiries.db` - Contact form enquiries
-- `newsletter.db` - Newsletter subscriptions
-
-## 📧 Email Configuration
-
-Update the email configuration in the route files:
-- Gmail SMTP is configured by default
-- Ethereal Email is used as fallback for testing
-- Update credentials in `routes/appointments.js`, `routes/enquiry.js`, and `routes/newsletter.js`
-
-## 🔧 Environment Variables
-
-Create a `.env` file in the root directory for sensitive configuration:
 ```env
-EMAIL_USER=your-email@gmail.com
-EMAIL_PASS=your-app-password
+NODE_ENV=development
 PORT=3000
-NODE_ENV=production
+OPENAI_API_KEY=your_openai_api_key
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASS=your_app_password
 ```
 
-## 🚦 Migration from PHP
+## Deployment
 
-This backend was successfully migrated from PHP to Node.js with the following improvements:
-- ✅ Better performance and scalability
-- ✅ Modern JavaScript ecosystem
-- ✅ Improved error handling
-- ✅ Enhanced security features
-- ✅ Better development experience
-- ✅ Consistent API responses
+### Vercel Deployment
 
-## 🛡️ Security Features
+The project is configured for Vercel deployment:
 
-- **Helmet**: Security headers
-- **Rate Limiting**: Prevents abuse
-- **CORS**: Cross-origin resource sharing
-- **Input Validation**: Data sanitization
-- **SQL Injection Protection**: Parameterized queries
-
-## 📝 Development
-
-For development with auto-restart:
 ```bash
-npm run dev
+# Deploy to Vercel
+vercel --prod
 ```
 
-## 🐛 Troubleshooting
+### Local Development
 
-### Node.js Not Found
-If you get "node is not recognized" error:
-1. Install Node.js from [nodejs.org](https://nodejs.org/)
-2. Restart your terminal/command prompt
-3. Verify installation with `node --version`
+```bash
+# Start backend server
+cd backend
+npm run dev
 
-### Port Already in Use
-If port 3000 is busy:
-1. Change the port in `server.js` (line ~95)
-2. Or set PORT environment variable: `set PORT=3001`
+# Server runs on http://localhost:3000
+```
 
-### Database Issues
-- Database files are created automatically
-- Check `database/` directory permissions
-- Ensure SQLite3 module is installed: `npm install sqlite3`
+## API Endpoints
 
-## 📞 Support
+- `GET /` - Main website
+- `GET /booking` - Booking page
+- `POST /api/appointments` - Create appointment
+- `POST /api/enquiry` - Submit enquiry
+- `POST /api/chatbot` - Chatbot interaction
+- `POST /api/newsletter` - Newsletter signup
+- `GET /api/health` - Health check
 
-For issues or questions about the Node.js backend conversion, please check:
-1. Console logs for detailed error messages
-2. Database file permissions
-3. Node.js and npm versions
-4. Network connectivity for email features
+## Contributing
 
----
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
 
-**Migration completed successfully!** 🎉
-The backend is now running on modern Node.js technology stack.
+## License
+
+MIT License - see LICENSE file for details.
+
+## Contact
+
+- Website: [swftagency.com](https://swftagency.com)
+- Email: swftagency.cell@gmail.com
+- GitHub: [@swftagency-cell](https://github.com/swftagency-cell)

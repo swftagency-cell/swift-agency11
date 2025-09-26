@@ -1,0 +1,11 @@
+2025/09/25-09:43:35.881 2104 Reusing MANIFEST C:\xampp\htdocs\swift agency\backend\.wwebjs_auth\session-swift-agency-chatbot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/25-09:43:35.882 2104 Recovering log #401
+2025/09/25-09:43:35.921 2104 Reusing old log C:\xampp\htdocs\swift agency\backend\.wwebjs_auth\session-swift-agency-chatbot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000401.log 
+2025/09/25-09:43:40.777 e5c Level-0 table #406: started
+2025/09/25-09:43:40.785 e5c Level-0 table #406: 98357 bytes OK
+2025/09/25-09:43:40.787 e5c Delete type=0 #401
+2025/09/25-09:43:40.787 e5c Manual compaction at level-0 from '\x00\x8e\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x8f\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/09/25-09:43:45.748 39c Compacting 1@1 + 1@2 files
+2025/09/25-09:43:45.913 39c Generated table #407@1: 29253 keys, 1290229 bytes
+2025/09/25-09:43:45.913 39c Compacted 1@1 + 1@2 files => 1290229 bytes
+2025/09/25-09:43:45.914 39c compacted to: files[ 0 0 1 0 0 0 0 ]

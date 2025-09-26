@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "server.js",
+      "src": "backend/server.js",
       "use": "@vercel/node"
     }
   ],
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "/server.js"
+      "dest": "/backend/server.js"
     },
     {
       "src": "/(.*\\.(css|js|jpg|jpeg|png|gif|svg|ico|html))",
@@ -19,11 +19,11 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/server.js"
+      "dest": "/backend/server.js"
     }
   ],
   "functions": {
-    "server.js": {
+    "backend/server.js": {
       "maxDuration": 30,
       "memory": 1024
     }
